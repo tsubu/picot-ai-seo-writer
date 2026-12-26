@@ -2,7 +2,8 @@
     'use strict';
 
     const { registerPlugin } = wp.plugins;
-    const { PluginSidebar } = wp.editPost;
+    // wp.editPost.PluginSidebar is deprecated since WordPress 6.6; prefer wp.editor.
+    const PluginSidebar = (wp.editor && wp.editor.PluginSidebar) || wp.editPost.PluginSidebar;
     const { PanelBody, TextControl, TextareaControl, SelectControl, Button } = wp.components;
     const { useState, useEffect, createElement: el, Fragment } = wp.element;
 

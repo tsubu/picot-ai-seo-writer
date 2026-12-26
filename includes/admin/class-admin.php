@@ -213,7 +213,7 @@ class Admin
                 wp_enqueue_script(
                     'picot-ai-seo-writer-block-editor',
                     PICOT_SEO_WRITING_PLUGIN_URL . 'assets/js/block-editor.js',
-                    ['picot-ai-seo-writer-loading-overlay', 'wp-blocks', 'wp-element', 'wp-edit-post', 'wp-plugins', 'wp-components', 'wp-data', 'wp-i18n', 'wp-api-fetch'],
+                    ['picot-ai-seo-writer-loading-overlay', 'wp-blocks', 'wp-element', 'wp-editor', 'wp-edit-post', 'wp-plugins', 'wp-components', 'wp-data', 'wp-i18n', 'wp-api-fetch'],
                     $block_js_ver,
                     true
                 );
