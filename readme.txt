@@ -4,7 +4,7 @@ Tags: seo, ai, gemini, writing, content
 Requires at least: 7.0
 Tested up to: 7.3
 Requires PHP: 8.0
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,11 @@ Free-tier quotas, token limits, rate limits, model availability, and Google poli
 
 == Changelog ==
 
+= 1.0.7 =
+* Lowered the minimum PHP version to 8.0.
+* Tested up to WordPress 7.3.
+* The block editor sidebar now uses wp.editor.PluginSidebar instead of the deprecated wp.editPost.PluginSidebar.
+
 = 1.0.6 =
 * Added Picot MCP integration (`picot_seo_writer` tool) for keyword article generation.
 
@@ -131,6 +136,9 @@ Free-tier quotas, token limits, rate limits, model availability, and Google poli
 * Reference URL resolution for grounded sources.
 
 == Upgrade Notice ==
+
+= 1.0.7 =
+Lowers the minimum PHP version to 8.0 and removes a block editor deprecation warning.
 
 = 1.0.6 =
 Adds Picot MCP integration for keyword article generation.
