@@ -13,7 +13,7 @@
  * Domain Path: /languages
  * Requires at least: 7.0
  * Requires PHP: 8.3
- * Tested up to: 7.2
+ * Tested up to: 7.3
  */
 
 if (!defined('ABSPATH')) {
